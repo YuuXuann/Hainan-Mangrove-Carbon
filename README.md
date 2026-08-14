@@ -4,27 +4,6 @@ This repository provides the derived data and Python scripts used to reproduce t
 
 The original spatial preprocessing was conducted in ArcGIS 10.2. The scripts provided here reproduce the carbon stock calculations from the archived pixel-level derived dataset and implement the sensitivity analyses.
 
-## Repository structure
-
-```text
-Hainan_Mangrove_Carbon/
-│
-├── README.md
-├── requirements.txt
-│
-├── data/
-│   └── HN_Post2000_CarbonInput.csv
-│
-├── scripts/
-│   ├── 01_run_carbon_analysis.py
-│   ├── 02_run_soc_sensitivity.py
-│   └── 03_run_recovery_model_sensitivity.py
-│
-└── results/
-```
-
-The `results` directory is automatically created by the scripts and contains generated summary tables.
-
 ## Data
 
 ### HN_Post2000_CarbonInput.csv
